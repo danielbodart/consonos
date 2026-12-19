@@ -1,0 +1,13 @@
+{
+  "version": "0.11.11",
+  "assets": {
+    "x86_64-linux": {
+      "url": "https://github.com/danielbodart/consonos/releases/download/v0.11.11/consonos-linux-x64",
+      "hash": "sha256-yhcRFcqTE1Zo69YJj/8XatIyD4JQDNDF9a87CpWRrno="
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/danielbodart/consonos/releases/download/v0.11.11/consonos-linux-arm64",
+      "hash": "sha256-/t/3pl1Szpp+lkmlyJr01HjyUo8ZN8A3zq8IAolQw3M="
+    }
+  }
+}
