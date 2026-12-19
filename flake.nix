@@ -1,10 +1,10 @@
 {
   description = "consonos: a Sonos on the PC's optical output that follows the PC's volume";
 
-  # nixos-26.05, the release nix-config builds every host from. The package
+  # nixos-unstable, which nix-config builds every host from. The package
   # needs little from it (a derivation that installs one file), and nothing
-  # here builds Go any more, so the unstable branch's Go 1.27 is not needed.
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+  # here builds Go any more.
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
   outputs =
     { self, nixpkgs }:
